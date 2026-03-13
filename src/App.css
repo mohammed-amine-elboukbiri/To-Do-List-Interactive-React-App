@@ -1,0 +1,102 @@
+/* Reset simple */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef2f5;
+}
+
+/* Centre toute l'application */
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Carte principale */
+.container {
+  background: white;
+  padding: 30px;
+  width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Titre */
+h1 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+/* Formulaire */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Champ input */
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Boutons */
+button {
+  padding: 10px 14px;
+  border: none;
+  background: #3498db;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Liste */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Tâche */
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f4f6f8;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+/* Texte de la tâche */
+li span {
+  flex: 1;
+  font-size: 15px;
+}
+
+/* Tâche terminée */
+.terminee {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Bouton supprimer */
+li button {
+  background: #e74c3c;
+}
+
+li button:hover {
+  background: #c0392b;
+}
